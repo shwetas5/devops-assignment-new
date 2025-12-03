@@ -39,3 +39,4 @@ pipeline {
     }
   }
 }
+git credentialsId: 'shweta7725277@gmail.com', url: 'https://github.com/shwetas5/devops-assignment-new.git'
